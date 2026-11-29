@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#c8a24b" stroke-width="3"/>
+  <circle cx="100" cy="100" r="68" fill="none" stroke="#c8a24b" stroke-width="1.5"/>
+  <path id="stampCircle" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0" fill="none"/>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#c8a24b" letter-spacing="3.5">
+    <textPath href="#stampCircle">CABINET D'AVOCATS • BARREAU DE PARIS •</textPath>
+  </text>
+  <text x="100" y="113" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#c8a24b">CS</text>
+</svg>
