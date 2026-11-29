@@ -1,6 +1,6 @@
 :root {
-  --navy: #0d1b2e;
-  --navy-deep: #091120;
+  --navy: #00137a;
+  --navy-deep: #000d57;
   --gold: #c8a24b;
   --gold-dark: #a98636;
   --ink: #16202e;
@@ -132,7 +132,7 @@ section { scroll-margin-top: 84px; }
   color: #fff;
   position: relative;
   background:
-    linear-gradient(rgba(9, 17, 32, .82), rgba(9, 17, 32, .62)),
+    linear-gradient(rgba(0, 19, 122, .78), rgba(0, 13, 87, .6)),
     url("../img/hero.svg") center / cover no-repeat,
     var(--navy-deep);
 }
