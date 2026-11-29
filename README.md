@@ -26,15 +26,26 @@ Règle déontologique : n'y publier que des opérations **déjà rendues publiqu
   - `logo-cartouche.jpg` → logo cartouche, utilisé comme favicon
   - `portrait.jpg` → photo retenue (CHADI-2, optimisée web)
   - `portrait-alt.jpg` → photo alternative (DSCF4704) : la renommer en `portrait.jpg` pour l'utiliser
-  - `stamp.svg` → **à remplacer** par ton tampon vectoriel (photo + pied de page)
+  - `stamp.svg` → badge vectoriel (logo cartouche extrait de ton PDF Capinsight, page 1), utilisé près de la photo et en pied de page — remplaçable par un vrai tampon rond si tu en as un séparément
   - `hero.svg` → fond abstrait du hero (remplaçable par une photo de Paris/Seine)
+
+## Statistiques de fréquentation (GoatCounter)
+
+Un compteur GoatCounter est intégré aux 3 pages (`<script async src="https://gc.zgo.at/count.js" data-goatcounter="...">`).
+
+1. Créer un compte gratuit sur [goatcounter.com](https://www.goatcounter.com), y ajouter le site (`chadisleiman-hue.github.io/chadisleimanavocat`).
+2. Copier le **code du site** fourni (format `xxxxx.goatcounter.com`).
+3. Remplacer `VOTRE-CODE` dans `index.html`, `deals.html` et `mentions-legales.html` (attribut `data-goatcounter`), puis pousser.
+4. Les vues apparaissent alors dans le tableau de bord GoatCounter (vues totales, par page, référents, pays, appareils).
+
+Sans cookie ni donnée personnelle : conforme RGPD (mention ajoutée dans `mentions-legales.html`).
 
 ## Publier gratuitement sur GitHub Pages
 
-1. Créer un dépôt **public** sur GitHub (ex. `chadi-sleiman`).
-2. Pousser le contenu de ce dossier dans le dépôt (branche `main`).
-3. Dans le dépôt : `Settings → Pages → Source : Deploy from a branch → Branch : main / root → Save`.
-4. Adresse : `https://<votre-compte>.github.io/<nom-du-depot>/` (disponible en quelques minutes).
+1. Dépôt public `chadisleimanavocat` créé, branche `main` poussée.
+2. Pages activé via la branche **`gh-pages`** (pousser `main` vers `gh-pages` active Pages automatiquement).
+3. **À chaque modification : pousser sur `main` ET sur `gh-pages`** (ex. `git push origin main:gh-pages`), le site se met à jour en ~1 min.
+4. Adresse : `https://chadisleiman-hue.github.io/chadisleimanavocat/`.
 
 ## Test local
 
